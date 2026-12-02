@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Compiled JavaScript
+dist/
+
+# IDE settings
+.idea/
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+
+# TypeScript build cache
+*.tsbuildinfo
+
+# Logs
+*.log
